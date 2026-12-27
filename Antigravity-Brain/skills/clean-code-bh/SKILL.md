@@ -1,9 +1,9 @@
 ---
-name: code-review-bh
+name: clean-code-bh
 description: Unified multi-axis code review, lazy-senior minimalism (Ponytail), and behavior-preserving code simplification. Use before merging any change, when reviewing code/PRs/diffs (even inline), when pushing back on over-engineering/unneeded dependencies, or when refactoring and reducing complexity of working code.
 ---
 
-# Code Review-BH (`code-review-bh`)
+# Clean Code-BH (`clean-code-bh`)
 
 Multi-dimensional code review, **Ponytail** anti-over-engineering discipline ("the best code is the code never written"), and behavior-preserving code simplification in one skill.
 
@@ -142,4 +142,4 @@ See `references/code-simplification.md` for full pattern tables and TypeScript/P
 - **ponytail (`DietrichGebert/ponytail`):** https://github.com/DietrichGebert/ponytail - Lazy-senior minimalism modes (`lite`/`full`/`ultra`), `ponytail-review` lens, and strict safety guardrails.
 - **agent-skills (`addyosmani/agent-skills`):** https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality - Five-axis review, change sizing, structural remedies, and dependency discipline.
 - **Claude Code Simplifier (`anthropics/claude-plugins-official`):** https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md - Behavior-preserving code simplification workflow.
-- **Agent-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/code-review-bh - Canonical consolidated distribution of `code-review-bh`.
+- **Agent-Brain-Bh (Master Repo):** https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/clean-code-bh - Canonical consolidated distribution of `clean-code-bh`.
