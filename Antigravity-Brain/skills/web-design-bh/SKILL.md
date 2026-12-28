@@ -41,6 +41,10 @@ Production-grade frontend engineering, intentional visual direction, `shadcn/ui`
 - **Spacing and responsive:** mobile-first (`320px`, `768px`, `1024px`, `1440px`), `0.25rem` spacing scale (no arbitrary `13px`), flex/grid over JS layout measurement, `min-w-0` on flex children for `truncate`/`line-clamp-*`, and `env(safe-area-inset-*)` for full-bleed mobile.
 - **Forms:** use `react-hook-form` + `zod` (`@hookform/resolvers/zod`), explicit `<label htmlFor>`, correct `type`/`inputmode`/`autocomplete`, inline errors, never block paste (`onPaste` + `preventDefault`), and `spellCheck={false}` on emails/codes/usernames.
 - **Motion:** brisk `140ms-240ms` `cubic-bezier(0.22, 1, 0.36, 1)`. Animate `transform`/`opacity`/`clip-path` only; never `transition: all`; always honor `@media (prefers-reduced-motion: reduce)`.
+- **Micro-interaction pattern (Expandable Search Bar):**
+  - *Initial state:* compact icon-only button aligned in header/toolbar (no visible input/placeholder, zero layout shift on siblings).
+  - *2-phase interaction:* Phase 1 (`0-120ms`) subtle press feedback `scale(0.92)` + opacity/color shift; Phase 2 (`120-400ms`, `cubic-bezier(0.22, 1, 0.36, 1)`) morph container width (`190-240px`, `height: 36-40px`, `border-radius: 999px`), background, and border; reveal input/placeholder (*"Tìm kiếm nhanh…"*) after expansion starts and auto-focus once expanded.
+  - *Behavior & guardrails:* `Enter` submits existing search logic; clicking the left icon while expanded must not accidentally submit; `Escape` or safe click-outside collapses (fade input out first); prevent overlapping animations on rapid clicks; respect `prefers-reduced-motion`, mobile width, and provide `aria-label` on both button and input.
 
 ## 4. UI Review & Audit Checklist (Web Interface Guidelines)
 
