@@ -66,6 +66,7 @@ Use this checklist before shipping or when asked to *"review my UI"*, *"audit de
   - `outline-none` without `focus-visible` replacement
   - `<div>`/`<span>` with `onClick` instead of `<button>` or `<a>`
   - Images without dimensions, inputs without labels, icon buttons without `aria-label`
+  - AI-slop tells across web & mobile: overused purple gradients, random glows, emoji labels, shouty/hype copy, uneven spacing, and layout shifts
   - Layout verified across desktop (above + below fold) and mobile (`390x844`) with zero horizontal overflow.
 - **UI Polish & Critique Pass:** after building, run a second pass for optical alignment, consistent border-radius/spacing, copy tightening, and severity-ranked fixes; verify the rendered result in a real browser when possible.
 - **Domain Presets (starting points, adapt to brief):**
@@ -93,3 +94,4 @@ Use this checklist before shipping or when asked to *"review my UI"*, *"audit de
 - **Interface Polish Skills (`jakubkrehel/skills`):** https://github.com/jakubkrehel/skills
 - **Frontend Agent Skills (`hueyexe`):** https://github.com/hueyexe/frontend-agent-skills
 - **Design System Governance (`akillness/jeo-skills`):** https://github.com/akillness/jeo-skills
+- **Unslop Anything (`erkamyaman/unslop-anything`):** https://github.com/erkamyaman/unslop-anything
