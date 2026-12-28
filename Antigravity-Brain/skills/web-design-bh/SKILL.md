@@ -79,7 +79,13 @@ Use this checklist before shipping or when asked to *"review my UI"*, *"audit de
 - **Design Token Governance & Modular Polish:**
   - Keep tokens layered (`primitive` -> `semantic` -> `component`) for consistent multi-screen theming, and run focused micro-passes for typography (`better-typography`), motion (`better-motion`), and inclusive accessibility (`better-accessibility`).
 
-## 5. References (Upgrade & Audit Sources)
+## 5. Deep-Dive References (Read On Demand)
+
+- `references/motion-patterns.md` - Expandable Search Bar CSS/2-phase morph, dialog/drawer, tabs indicator, and stable skeletons.
+- `references/shadcn-patterns.md` - `shadcn/ui` + Tailwind composition, `react-hook-form` + `zod`, responsive data table, and dialog patterns.
+- `references/a11y-checklist.md` - Full WCAG AA and Web Interface Guidelines pre-ship checklist.
+
+## 6. References (Upgrade & Audit Sources)
 
 - **Frontend Design (Anthropic):** https://github.com/anthropics/skills/tree/main/skills/frontend-design
 - **Design Taste (`taste-skill`):** https://github.com/Leonxlnx/taste-skill
