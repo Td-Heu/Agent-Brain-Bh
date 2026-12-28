@@ -82,5 +82,5 @@ powershell -ExecutionPolicy Bypass -File "C:\Users\ADMIN\.gemini\config\skills\p
 
 ## 5. Reference Sources & Auto-Update
 
-- **Canonical Repo:** `https://github.com/AnHeuVn/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/package-bh`
+- **Canonical Repo:** `https://github.com/Td-Heu/AgentBrain/tree/main/Antigravity-Brain/skills/package-bh`
 - **Local Scripts:** `scripts/scan_bloat.ps1`
