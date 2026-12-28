@@ -44,6 +44,7 @@ description: "All-in-one EPUB processing engine with 3 modes: (1) Translate CN/E
 - **Quota-saving model cascade:** Prefer `flash_lite` -> fallback `flash` -> final fallback `4 hydrogen low`.
 - **Hanzi Audit:** `len(re.findall(r'[\u4e00-\u9fff]', text)) <= 50`. If exceeded, re-queue for re-translation.
 - **Vietnamese Prose & Consistency:** Maintain a shared glossary for character names, realms/levels (*cảnh giới*), sects (*tông môn*), and skills (*công pháp*); keep *xưng hô* (pronouns: *hắn/ta/ngươi/huynh/đệ/tiền bối*) consistent with genre (*tiên hiệp*, *đô thị*, *kiếm hiệp*); avoid stiff raw *convert* phrasing.
+- **1:1 Fidelity & Clean Output:** Translate sentence-by-sentence keeping the original tone and meaning intact (no omissions, additions, or wording drift). Output **only** the clean translation — never add warnings, intros, or side notes so re-injection into XHTML stays spotless.
 
 ---
 
@@ -73,5 +74,5 @@ description: "All-in-one EPUB processing engine with 3 modes: (1) Translate CN/E
 
 ## 5. Reference Sources & Auto-Update
 
-- **Canonical Repo:** `https://github.com/Td-Heu/AgentBrain/tree/main/Antigravity-Brain/skills/epub-bh`
+- **Canonical Repo:** `https://github.com/Td-Heu/Agent-Brain-Bh/tree/main/Antigravity-Brain/skills/epub-bh`
 - **Local Scripts:** `scripts/epub_audit.py`, `scripts/pack_final_epub.py`
